@@ -12,25 +12,15 @@ Frontend is where I'm strongest, but I'm comfortable going beyond it when the pr
 
 ## Saroh
 
-[Saroh](https://saroh.in) is the project I use to experiment with ideas outside my day-to-day work.
+[Saroh](https://saroh.in) is a personal engineering project I started to experiment with technologies, architecture and product ideas outside my day-to-day work.
 
-It started as a place where I could try technologies and architecture decisions freely, break things, understand why they broke, and improve them.
+It gives me a place to try things freely, understand where an approach breaks down, refactor it, and learn from those decisions.
 
-Today it's becoming a platform for small businesses to manage their online commerce and operations from one place.
+Right now, Saroh is still **under development**. The current implementation covers parts of a small-business commerce system such as products, inventory, customers, orders, content and team management.
 
-The code is available at [github.com/saroh-labs/saroh.in](https://github.com/saroh-labs/saroh.in).
+I'm gradually shaping it into something that can help small businesses manage more of their online operations from one place, while keeping the code source-available for people who want to explore or run it themselves.
 
-Under the hood, it's a **pnpm + Turborepo monorepo** with multiple Next.js applications, shared packages and a NestJS API.
-
-Some of the things I've been working on there:
-
-* keeping database access and business logic behind a single API boundary
-* shared authentication across applications
-* reusable UI and chart packages
-* products, variants, inventory, customers and order workflows
-* making the architecture easier to change as the product grows
-
-Saroh is source-available and can also be self-hosted.
+[View the project →](https://github.com/saroh-labs/saroh.in)
 
 ---
 
