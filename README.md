@@ -69,8 +69,15 @@ Turborepo · pnpm · Docker · GitHub Actions
 
 ---
 
-I'm currently interested in **Senior Software Engineer** and **Senior Frontend Engineer** opportunities.
+## GitHub stats
 
-📫 [mohit@himohit.me](mailto:mohit@himohit.me)
-🌐 [himohit.me](https://himohit.me)
-💼 [LinkedIn](https://linkedin.com/in/himohitmehta)
+<p>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=himohitmehta&show_icons=true&hide_border=true"
+    alt="Mohit's GitHub stats"
+  />
+</p>
+
+---
+
+📫 [mohit@himohit.me](mailto:mohit@himohit.me) · 🌐 [himohit.me](https://himohit.me) · 💼 [LinkedIn](https://linkedin.com/in/himohitmehta)
