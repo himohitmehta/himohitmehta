@@ -26,20 +26,7 @@ I'm gradually shaping it into something that can help small businesses manage mo
 
 ## Things I like working on
 
-**Frontend architecture**
-Building applications that stay manageable as features and teams grow.
-
-**AI interfaces**
-Streaming chat experiences where responses can become text, tables, maps or visualizations instead of just message bubbles.
-
-**Performance**
-Bundle optimisation, lazy loading, page weight, rendering performance and Core Web Vitals.
-
-**Product engineering**
-Features such as subscriptions, payments, authentication, role-based access and workflows where frontend and backend concerns meet.
-
-**Monorepos & shared systems**
-Reusable packages and application structures that reduce duplication without making the architecture harder to understand.
+Frontend architecture · AI interfaces · Performance · Product engineering · Monorepos & shared systems
 
 ---
 
@@ -57,6 +44,16 @@ NestJS · Node.js · FastAPI · PostgreSQL · MongoDB · Redis
 **Tooling**
 Turborepo · pnpm · Docker · GitHub Actions
 
+---
+
+## GitHub stats
+
+<p>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=himohitmehta&show_icons=true&hide_border=true"
+    alt="Mohit's GitHub stats"
+  />
+</p>
 ---
 
 
