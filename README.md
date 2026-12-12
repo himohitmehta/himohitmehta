@@ -1,62 +1,22 @@
-# Hi, I'm Mohit 👋
+# Mohit Mehta
 
-I'm a software engineer with a strong frontend background, mostly working with **React, Next.js and TypeScript**.
+Lead Engineer at [Saroh](https://saroh.in). Six years building production web apps in React, Next.js and TypeScript.
+Open to senior frontend and full-stack roles, remote. **[Book a 30-min call →](https://himohit.me/book)**
 
-Over the years I've worked on e-commerce products, AI chat interfaces, SaaS applications, climate dashboards and mobile apps.
+I work on the parts of a product that get complicated over time: application state, shared components,
+dashboards, billing, auth, performance, and keeping a growing codebase understandable.
+Frontend is where I'm strongest; I also work with NestJS, FastAPI, PostgreSQL, payments and MCP integrations
+when the feature needs it.
 
-I enjoy working on the parts of a product that usually become complicated over time — application state, reusable components, dashboards, billing flows, authentication, performance, and keeping a growing codebase understandable.
+### Saroh
+Saroh runs a small business online: website, products, bookings, orders, customers and enquiries.
+[How I built it](https://himohit.me/work/saroh) · [Source](https://github.com/saroh-labs/saroh.in)
 
-Frontend is where I'm strongest, but I'm comfortable going beyond it when the problem needs it. I've worked with **NestJS, FastAPI, PostgreSQL, MCP integrations, payments, authentication and deployment tooling** as part of building complete product features.
+### Recent writing
+- [Caching API reads by how often they change](https://himohit.me/writing/caching-api-reads-by-how-often-they-change)
+- [Cutting duplicate API calls in a Next.js app on Cloudflare Workers](https://himohit.me/writing/cutting-duplicate-api-calls-in-a-nextjs-app-on-cloudflare-workers)
+- [Building a calendar app with Next.js, MongoDB and Redux](https://himohit.me/writing/building-a-calendar-app)
 
----
+**Stack:** React · Next.js · TypeScript · React Native · Tailwind · TanStack Query · NestJS · PostgreSQL · Redis · Turborepo
 
-## Saroh
-
-[Saroh](https://saroh.in) is a personal engineering project I started to experiment with technologies, architecture and product ideas outside my day-to-day work.
-
-It gives me a place to try things freely, understand where an approach breaks down, refactor it, and learn from those decisions.
-
-Right now, Saroh is still **under development**. The current implementation covers parts of a small-business commerce system such as products, inventory, customers, orders, content and team management.
-
-I'm gradually shaping it into something that can help small businesses manage more of their online operations from one place, while keeping the code source-available for people who want to explore or run it themselves.
-
-[View the project →](https://github.com/saroh-labs/saroh.in)
-
----
-
-## Things I like working on
-
-Frontend architecture · AI interfaces · Performance · Product engineering · Monorepos & shared systems
-
----
-
-## Tech I use often
-
-**Frontend**
-React · Next.js · TypeScript · React Native · Tailwind CSS · Material UI · shadcn/ui
-
-**State & data**
-TanStack Query · Zustand · Redux · React Hook Form · Zod
-
-**Backend**
-NestJS · Node.js · FastAPI · PostgreSQL · MongoDB · Redis
-
-**Tooling**
-Turborepo · pnpm · Docker · GitHub Actions
-
----
-
-## GitHub stats
-
-<p>
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=himohitmehta&show_icons=true&hide_border=true"
-    alt="Mohit's GitHub stats"
-  />
-</p>
-
-
----
-
-
-📫 [mohit@himohit.me](mailto:mohit@himohit.me) · 🌐 [himohit.me](https://himohit.me) · 💼 [LinkedIn](https://linkedin.com/in/himohitmehta)
+[himohit.me](https://himohit.me) · [mohit@himohit.me](mailto:mohit@himohit.me) · [LinkedIn](https://linkedin.com/in/himohitmehta)
